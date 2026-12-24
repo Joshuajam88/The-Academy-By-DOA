@@ -32,7 +32,7 @@ import AdminDashboard from './components/AdminDashboard';
 import logo from './images/DOA-LOGO-transparent.png';
 import UpdateCard from './components/UpdateCard';
 import physicalClassImage from './assets/Live talk show.jpeg';
-import liveSessionImage from './assets/class.jpeg';
+import liveSessionImage from './assets/Class.jpeg';
 import SignInModal from './components/SignInModal';
 import StudentDashboard from './components/StudentDashboard';
 import useScrollReveal from './hooks/useScrollReveal';
