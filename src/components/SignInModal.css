@@ -1,0 +1,221 @@
+.signin-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    background: rgba(8, 24, 20, 0.68);
+    backdrop-filter: blur(5px);
+}
+
+.signin-modal {
+    position: relative;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 390px;
+    max-height: calc(100dvh - 24px);
+    overflow: hidden;
+    padding: 25px 26px 20px;
+    border: 1px solid #e5ebe7;
+    border-radius: 18px;
+    background: #fff;
+    color: #172b26;
+    box-shadow: 0 20px 65px rgba(0, 0, 0, 0.22);
+}
+
+.signin-close {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    width: 30px;
+    height: 30px;
+    border: 0;
+    border-radius: 50%;
+    background: #f0f4f1;
+    color: #344a42;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.signin-heading {
+    text-align: center;
+    margin: 0 0 18px;
+    padding: 0 12px;
+}
+
+.signin-heading h2 {
+    margin: 0 0 6px;
+    font-size: 25px;
+    line-height: 1.2;
+    letter-spacing: -0.6px;
+}
+
+.signin-heading p {
+    margin: 0;
+    color: #68766f;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.signin-google,
+.signin-submit {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 43px;
+    padding: 10px 12px;
+    border-radius: 9px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.signin-google {
+    gap: 10px;
+    border: 1px solid #d9e1dc;
+    background: #fff;
+    color: #263b33;
+}
+
+.google-g {
+    font-size: 18px;
+    font-weight: 800;
+    color: #4285f4;
+}
+
+.signin-divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+    color: #85918b;
+    font-size: 9px;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.signin-divider::before,
+.signin-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #e8ede9;
+}
+
+.signin-modal form {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.signin-modal label {
+    color: #33483e;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.signin-modal input {
+    box-sizing: border-box;
+    width: 100%;
+    height: 40px;
+    margin: 0 0 5px;
+    padding: 0 11px;
+    border: 1px solid #d9e1dc;
+    border-radius: 8px;
+    outline: none;
+    background: #fff;
+    color: #172b26;
+    font: inherit;
+    font-size: 13px;
+}
+
+.signin-modal input:focus {
+    border-color: #246b53;
+    box-shadow: 0 0 0 3px rgba(36, 107, 83, 0.1);
+}
+
+.signin-submit {
+    margin-top: 4px;
+    border: 0;
+    background: #123b32;
+    color: #fff;
+}
+
+.signin-create {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    margin-top: 17px;
+    color: #68766f;
+    font-size: 11px;
+    text-align: center;
+}
+
+.signin-create button {
+    padding: 3px;
+    border: 0;
+    background: transparent;
+    color: #176348;
+    font: inherit;
+    font-weight: 750;
+    cursor: pointer;
+}
+
+.signin-error {
+    margin: 2px 0 5px;
+    color: #b42318;
+    font-size: 11px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.signin-google:disabled,
+.signin-submit:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+@media (max-height: 600px) {
+    .signin-modal {
+        padding: 15px 22px 12px;
+    }
+
+    .signin-heading {
+        margin-bottom: 10px;
+    }
+
+    .signin-heading h2 {
+        font-size: 21px;
+    }
+
+    .signin-divider {
+        margin: 9px 0;
+    }
+
+    .signin-modal form {
+        gap: 5px;
+    }
+
+    .signin-create {
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 380px) {
+    .signin-modal {
+        padding-right: 18px;
+        padding-left: 18px;
+    }
+
+    .signin-heading h2 {
+        font-size: 22px;
+    }
+}
